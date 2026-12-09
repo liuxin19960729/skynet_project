@@ -16,5 +16,5 @@ thread = 2
 logger = nil
 logpath = "."
 harbor = 0
-start = "main"	-- main script
+start = "bootstrap"	-- main script
 
